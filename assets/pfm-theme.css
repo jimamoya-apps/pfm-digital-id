@@ -1,0 +1,12 @@
+:root{
+  --pfm-navy:#1F3C88;
+  --pfm-blue:#2F5DAA;
+  --pfm-border:#E3E6ED;
+  --pfm-text:#1E293B;
+  --pfm-muted:#5B677A;
+
+  --bg:#FFFFFF;
+  --panel: rgba(255,255,255,.92);
+  --radius:22px;
+  --shadow: 0 10px 34px rgba(2, 14, 28, .12);
+}
